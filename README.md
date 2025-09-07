@@ -31,8 +31,8 @@ Prosta aplikacja serverless w Pythonie, umożliwiająca zarządzanie notatkami (
    ```bash
    sam local start-api
    ```
-   Teraz API działa pod `http://127.0.0.1:3000`
-5. Wdróż do AWS:
+   API działa na `http://127.0.0.1:3000`
+5. AWS:
    ```bash
    sam deploy --guided
    ```

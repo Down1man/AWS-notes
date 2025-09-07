@@ -20,7 +20,7 @@ Prosta aplikacja serverless w Pythonie, umożliwiająca zarządzanie notatkami (
 1. Zainstaluj [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html).
 2. Sklonuj repozytorium i wejdź do katalogu projektu:
    ```bash
-   git clone <twoje-repozytorium>
+   git clone notes-api
    cd notes-api
    ```
 3. Zbuduj aplikację:
